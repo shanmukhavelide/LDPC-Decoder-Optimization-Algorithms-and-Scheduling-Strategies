@@ -1,0 +1,4 @@
+Row,XOR,Addition,Comparison,Multiplication,Bitshift,tanh
+SP,0,0,0,9036,9636,9636
+NMS,9036,0,7836,1200,0,0
+OMS,9036,1200,7836,0,0,0

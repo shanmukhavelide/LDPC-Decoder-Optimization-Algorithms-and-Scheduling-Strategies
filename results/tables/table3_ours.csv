@@ -1,0 +1,19 @@
+Algo,Sched,Imax,Ours_dB,Sigma_dB,Paper_dB,Diff_dB,Status
+SP,Flooding,10,3.287,0.029,3.30,-0.013,ok
+SP,LBP,10,2.412,0.029,2.40,0.012,ok
+SP,RBP,10,2.531,0.081,2.90,-0.369,low error count
+SP,Flooding,25,2.251,0.023,2.30,-0.049,low error count
+SP,LBP,25,2.065,0.015,2.10,-0.035,ok
+SP,RBP,25,2.640,0.056,2.90,-0.260,low error count
+NMS,Flooding,10,3.321,0.015,3.38,-0.059,ok
+NMS,LBP,10,2.553,0.012,2.57,-0.017,ok
+NMS,RBP,10,2.456,0.044,2.43,0.026,low error count
+NMS,Flooding,25,2.479,0.016,2.45,0.029,low error count
+NMS,LBP,25,2.368,0.009,2.34,0.028,ok
+NMS,RBP,25,2.382,0.041,2.43,-0.048,low error count
+OMS,Flooding,10,3.307,0.021,3.33,-0.023,ok
+OMS,LBP,10,2.437,0.015,2.42,0.017,ok
+OMS,RBP,10,4.575,0.066,4.64,-0.065,ok
+OMS,Flooding,25,2.315,0.013,2.30,0.015,low error count
+OMS,LBP,25,2.162,0.009,2.15,0.012,ok
+OMS,RBP,25,4.696,0.050,4.64,0.056,ok

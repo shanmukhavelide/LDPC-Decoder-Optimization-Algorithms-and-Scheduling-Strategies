@@ -1,0 +1,28 @@
+# MATLAB temporary & autosave files
+*.asv
+*.m~
+*.autosave
+*.slxc
+matlab_crash_dump.*
+
+# Compiled MEX binaries (rebuild with: mex -O src/decoders/ldpc_rbp_mex.c -outdir src/decoders)
+*.mexw64
+*.mexa64
+*.mexmaci64
+*.obj
+*.o
+
+# Redundant backup archives and intermediate replication snapshots
+archive/
+*.zip
+
+# Microsoft Office temporary lock files
+~$*.docx
+~$*.pptx
+~$*.xlsx
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
